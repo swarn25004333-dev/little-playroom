@@ -1,0 +1,23 @@
+{
+  "name": "playroom-arcade",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Server-authoritative two-player arcade",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "matter-js": "^0.20.0",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "jsdom": "^29.1.1",
+    "prettier": "^3.10.3",
+    "socket.io-client": "^4.8.1"
+  }
+}
