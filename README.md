@@ -4,7 +4,7 @@ A static, phone-friendly game site hosted on GitHub Pages. The current seven gam
 
 ## Local use
 
-Serve this folder from a local static HTTP server, for example `python -m http.server 8000`, then open `http://localhost:8000/`. The existing games also require the PeerJS CDN and signaling service for online room play. Solo mode runs in the browser. Run the available checks with `node --test tests/*.test.cjs`. The previous inline game and sound scripts are now separated into `game.js` and `sound.js`; `invite.js` handles share links.
+Serve this folder from a local static HTTP server, for example `python -m http.server 8000`, then open `http://localhost:8000/`. The existing games also require the PeerJS CDN and signaling service for online room play. Solo mode runs in the browser. Run the available checks with `node --test tests/*.test.cjs`. The previous inline game and sound scripts are now separated into `game.js` and `sound.js`; `invite.js` handles share links and `catalog.js` handles game search and category filters.
 
 ## Implementation plan and status
 
@@ -12,7 +12,7 @@ Serve this folder from a local static HTTP server, for example `python -m http.s
 2. **Backend foundation — not configured.** Connect an authorized Supabase project, design security boundaries and database migrations, and implement room expiration, profiles, statistics, match history, reconnection and server-side move validation. A project and explicit access are required; do not place service-role keys in the frontend. Supabase Realtime alone should not be described as server-authoritative game validation.
 3. **Social and media — not started.** Add room chat, typing and reactions with proper authorization; design voice signaling, permission controls and a TURN service for restrictive networks.
 4. **Games — not started.** Implement requested games in small independently tested batches, with actual rules and bot support where appropriate. The requested list includes Color Clash, Truth or Dare, Draw & Guess, Chess, Checkers, Ludo, Snakes & Ladders, Air Hockey, Ping Pong, Hangman, 20 Questions, Never Have I Ever, Would You Rather, Couple Quiz, General Knowledge Quiz, Typing Race, Reaction Battle, Math Battle, Carrom and Mini Golf.
-5. **Dashboard, accessibility and launch — not started.** Add categories, search, settings and themes incrementally, then verify two-device play, reconnection, browser/device compatibility and performance before publishing.
+5. **Dashboard, accessibility and launch — in progress.** Search and category filters are available for the existing games; the remaining dashboard work is not started. Add categories, search, settings and themes incrementally, then verify two-device play, reconnection, browser/device compatibility and performance before publishing.
 
 ## Deployment and configuration
 
